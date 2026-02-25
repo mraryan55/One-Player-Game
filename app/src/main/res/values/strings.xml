@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Game Master</string>
+    <string name="spin_win_challenge"><![CDATA[🎯 Spin & Win Challenge]]></string>
+    <string name="score_0">Score: 0</string>
+</resources>

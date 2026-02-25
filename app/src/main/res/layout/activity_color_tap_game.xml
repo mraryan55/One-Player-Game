@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#EBE3A9"
+    tools:context=".ColorTapGame">
+
+    <!-- Score (Top Left) -->
+    <TextView
+        android:id="@+id/tvScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score: 0"
+        android:textColor="#F60303"
+        android:textSize="20sp"
+        android:fontFamily="@font/poppins_bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp" />
+
+    <!-- Top Score (Top Right) -->
+    <TextView
+        android:id="@+id/tvTopScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Top Score: 0"
+        android:textColor="#54DD19"
+        android:textSize="20sp"
+        android:fontFamily="@font/poppins_bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Color Name (below scores row) -->
+    <TextView
+        android:id="@+id/tvColorName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap: RED"
+        android:background="#F1ECF3"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvScore"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <!-- Top Button (Red) -->
+    <Button
+        android:id="@+id/btnRed"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:backgroundTint="#F44336"
+        android:text="Red"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/tvColorName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <!-- Bottom Left Button (Green) -->
+    <Button
+        android:id="@+id/btnGreen"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Green"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/btnRed"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <!-- Bottom Right Button (Blue) -->
+    <Button
+        android:id="@+id/btnBlue"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:backgroundTint="#2196F3"
+        android:text="Blue"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/btnRed"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
